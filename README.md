@@ -578,3 +578,16 @@ We track performance across releases. Latest results (v1.2.0, macOS M2 Pro, 32GB
 | Bulk insert (100) | 42ms | 98ms | 165ms | Single transaction |
 
 Benchmark source: `benchmarks/` directory. Run with `./gradlew jmh`.
+
+
+## Known Limitations
+
+We're transparent about what awesome-rsi currently **does not** support:
+
+- ❌ No built-in multi-tenancy (coming Q2 2026)
+- ❌ Single-region deployment only (multi-region planned)
+- ❌ No official Windows support (WSL works)
+- ❌ GraphQL not yet implemented (REST is first-class)
+- ❌ iOS SDK is community-maintained
+
+None of these are architectural blockers — just prioritization.
